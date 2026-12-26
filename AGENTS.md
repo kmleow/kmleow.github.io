@@ -256,3 +256,17 @@ npm run build
 # Preview production build locally
 npm run preview
 ```
+
+---
+
+## 8. Dependency & Security Override Policy
+
+Because this repository builds a purely static site (zero server runtime, trusted local inputs only), many transitive `npm audit` and Dependabot alerts are non-exploitable build-time advisories.
+
+- **Avoid Transitive `overrides` by Default**: Do **not** add `overrides` entries in `package.json` for non-exploitable transitive advisories. Blanket overrides bypass upstream semver ranges, shift compatibility risk onto this repository, and can silently downgrade or break dependencies once upstream packages catch up.
+- **Evaluate Real Exploitability First**: Before changing dependencies for an alert, check whether the affected code path is reachable at runtime or exposed to untrusted input during build (e.g., `astro → svgo → css-select → domutils` is not enabled in `astro.config.mjs` and never processes untrusted feeds or SVGs).
+- **Preferred Resolution Order**:
+  1. **Direct / in-range upgrade**: Apply normal upgrades (e.g., `npm audit fix` within existing semver ranges, lockfile-only changes) when available.
+  2. **Dismiss non-exploitable alerts**: Leave `package.json` clean and wait for upstream (`astro`, `svgo`, `tailwindcss`, etc.) to pull in the fixed version naturally.
+  3. **Scoped override as a last resort**: Only add an override when an advisory is genuinely exploitable in this repository's build or output—scope it to the parent package where possible and remove it once upstream releases a fix.
+
