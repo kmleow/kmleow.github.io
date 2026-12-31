@@ -215,14 +215,12 @@ The agent interviews author Leow Kah Man with 2–3 targeted questions to extrac
 - **Review Gate**: Present the draft directly to the author for critique. Refine and iterate on prose until the author is completely satisfied. **Do not generate hero images or run git push during this stage.**
 - **Diagram Standard**: Never insert raw Mermaid or ASCII block diagrams in article prose. All technical schematics, topologies, and workflows must be authored as dedicated, responsive vector SVGs placed in `public/images/diagrams/[slug].svg` with bold, high-contrast typography (16px–24px) for zero-JS native rendering.
 
-### Stage 4: Abstract Hero Image Generation & Visual Review
+### Stage 4: Content-Driven Hero Banner Generation & Visual Review
 - Once the post text is approved:
-  - If the author provides an image, crop to 16:9, convert to WebP/SVG, and place in `public/images/heroes/[slug].webp`.
-  - If AI-generated, create a pure **abstract architectural vector graphic (SVG)** into `public/images/heroes/[slug].svg` with:
-    - 16:9 aspect ratio (1200x675).
-    - Signature cream gradient background (`#FAF7F2` to `#ECE2D0`).
-    - Precision geometric motifs (isometric prisms, vector planes, reticles, coordinate ticks).
-    - **Zero text or labels** inside the hero image.
+  - The hero must be **relevant to the post's content**. Abstract art with no link to the article is retired. Choose one of the four archetypes in Section 5 and build it from authentic article evidence.
+  - If the author provides an image or screenshot, crop to 16:9, convert to WebP/SVG, and place in `public/images/heroes/[slug].webp`.
+  - Otherwise, author a 16:9 (1200x675) SVG in `public/images/heroes/[slug].svg` following the Section 5 rules (short 48px+ headline, safe zone, signature palette, no micro-text) and render a PNG for Open Graph.
+  - For posts with no benchmark, UI or code (opinion or leadership pieces), use the Architecture Pipeline archetype with a few short, content-derived labels.
 - **Review Gate**: Present the generated hero image to the author for visual approval.
 
 ### Stage 5: Local Build & Quality Verification

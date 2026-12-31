@@ -23,7 +23,7 @@ This repository is a **pure source repository** (the published HTML is generated
 * **Styling**: [Tailwind CSS](https://tailwindcss.com/) with modern container queries and responsive typography.
 * **Hosting & CDN**: GitHub Pages fronted by the Fastly edge network, delivering zero-client-runtime static HTML.
 * **Visual Identity**:
-  * **Hero Banners** (`public/images/heroes/`): Pure abstract architectural vector art (16:9 SVG), zero embedded text, optimized for responsive news cards and mobile viewports.
+  * **Hero Banners** (`public/images/heroes/`): Content-driven 16:9 banners (SVG with PNG for social cards) that visualise each post's own evidence, with a short bold headline and no micro-text, optimised for responsive news cards and mobile viewports.
   * **In-Article Diagrams** (`public/images/diagrams/`): High-contrast, responsive SVGs with prominent typography (`16px`–`24px`) matching article prose.
 * **SEO & Metadata**: JSON-LD `TechArticle` structured data, Google News-compliant RSS 2.0 (`/rss.xml`), and XML sitemaps (`/sitemap-index.xml`).
 * **Monetisation & Telemetry**: Google AdSense Auto Ads (`ca-pub-8585963436723502`) with verified `ads.txt` authorization, and anonymised Google Analytics 4.
@@ -36,7 +36,7 @@ This repository is a **pure source repository** (the published HTML is generated
 kmleow.github.io/
 ├── .github/workflows/deploy.yml   # GitHub Actions CI/CD pipeline
 ├── public/                        # Static assets (favicons, CNAME, ads.txt, robots.txt)
-│   ├── images/heroes/             # Abstract 16:9 vector hero banners (SVG)
+│   ├── images/heroes/             # Content-driven 16:9 hero banners (SVG + PNG)
 │   └── images/diagrams/           # High-resolution in-article technical schematics (SVG)
 ├── src/
 │   ├── content/blog/              # Markdown & MDX technical publications

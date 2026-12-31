@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF7F2" />
+      <stop offset="50%" stop-color="#F5EFE6" />
+      <stop offset="100%" stop-color="#ECE2D0" />
+    </linearGradient>
+    <linearGradient id="intentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#475569" />
+      <stop offset="100%" stop-color="#334155" />
+    </linearGradient>
+    <linearGradient id="harnessGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+    <linearGradient id="outcomeGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#059669" />
+    </linearGradient>
+    <filter id="cardShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="14" flood-color="#0F172A" flood-opacity="0.12" />
+    </filter>
+    <marker id="flowArrow" viewBox="0 0 10 10" refX="6" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#0F172A" />
+    </marker>
+  </defs>
+
+  <rect width="1200" height="675" fill="url(#bgGrad)" />
+
+  <g font-family="Inter, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" font-weight="800">
+    <text x="60" y="165" font-size="96" fill="#0F172A">I STOPPED</text>
+    <text x="60" y="265" font-size="96" fill="#0F172A">WRITING CODE</text>
+  </g>
+
+  <g font-family="Inter, 'Noto Sans', 'Helvetica Neue', Arial, sans-serif" text-anchor="middle">
+    <rect x="60" y="360" width="310" height="200" rx="24" fill="url(#intentGrad)" filter="url(#cardShadow)" />
+    <text x="215" y="450" font-size="52" font-weight="800" fill="#FFFFFF">INTENT</text>
+    <text x="215" y="498" font-size="28" font-weight="600" fill="#CBD5E1">EXPLICIT ASK</text>
+
+    <rect x="445" y="360" width="310" height="200" rx="24" fill="url(#harnessGrad)" filter="url(#cardShadow)" />
+    <text x="600" y="450" font-size="52" font-weight="800" fill="#FFFFFF">HARNESS</text>
+    <text x="600" y="498" font-size="28" font-weight="600" fill="#94A3B8">CONTEXT</text>
+
+    <rect x="830" y="360" width="310" height="200" rx="24" fill="url(#outcomeGrad)" filter="url(#cardShadow)" />
+    <text x="985" y="450" font-size="52" font-weight="800" fill="#FFFFFF">OUTCOME</text>
+    <text x="985" y="498" font-size="28" font-weight="600" fill="#D1FAE5">VERIFIED</text>
+  </g>
+
+  <g stroke="#0F172A" stroke-width="6" stroke-linecap="round" fill="none">
+    <line x1="380" y1="460" x2="432" y2="460" marker-end="url(#flowArrow)" />
+    <line x1="765" y1="460" x2="817" y2="460" marker-end="url(#flowArrow)" />
+  </g>
+</svg>
